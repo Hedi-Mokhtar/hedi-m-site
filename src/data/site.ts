@@ -22,6 +22,21 @@ export const services = [
   },
 ];
 
+export const softwareServices = [
+  {
+    title: 'Applications web et outils métier',
+    description: 'Un espace de gestion, un tableau de bord ou une application web adaptée aux besoins de votre équipe.',
+  },
+  {
+    title: 'Connexion de vos outils',
+    description: 'Faire circuler les informations entre vos outils, par exemple pour mettre à jour un catalogue ou transmettre une demande sans ressaisie.',
+  },
+  {
+    title: 'Modernisation logicielle',
+    description: 'Faire évoluer une application existante, préparer une migration ou documenter le système pour faciliter sa reprise par votre équipe.',
+  },
+];
+
 export const approach = [
   'Définir vos objectifs et examiner votre site si vous en avez déjà un.',
   'Valider les écrans et les contenus à reprendre.',

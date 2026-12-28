@@ -111,6 +111,9 @@ h2 { font-size: clamp(2.1rem, 5vw, 3.65rem); line-height: 1.02; letter-spacing: 
 .services h3 { font-size: 1.06rem; margin-bottom: .65rem; }
 .services p, .case-content p { color: var(--muted); }
 
+.software { border-top: 1px solid var(--line); }
+.software-intro { max-width: 46rem; margin-top: 1rem; color: var(--muted); }
+
 .approach { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; border-top: 1px solid var(--line); }
 .approach ol { margin: 0; padding-left: 1.4rem; }
 .approach li { padding: .65rem 0 .65rem .45rem; line-height: 1.45; }
