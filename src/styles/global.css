@@ -114,6 +114,11 @@ h2 { font-size: clamp(2.1rem, 5vw, 3.65rem); line-height: 1.02; letter-spacing: 
 .software { border-top: 1px solid var(--line); }
 .software-intro { max-width: 46rem; margin-top: 1rem; color: var(--muted); }
 
+.experience { border-top: 1px solid var(--line); }
+.experience-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem 2rem; }
+.experience-grid h3 { margin-bottom: .2rem; }
+.experience-role { margin-bottom: .5rem; font-size: .9rem; font-weight: 650; }
+
 .approach { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; border-top: 1px solid var(--line); }
 .approach ol { margin: 0; padding-left: 1.4rem; }
 .approach li { padding: .65rem 0 .65rem .45rem; line-height: 1.45; }
