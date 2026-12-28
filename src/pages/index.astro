@@ -66,15 +66,13 @@ import { projects } from '../data/projects';
 
   <section class="shell section experience" id="experience">
     <h2>J’ai travaillé avec eux</h2>
-    <div class="services experience-grid">
-      {experience.map(({ organization, role, description }) => (
-        <article>
-          <h3>{organization}</h3>
-          <p class="experience-role">{role}</p>
-          <p>{description}</p>
-        </article>
+    <ul class="experience-grid" role="list">
+      {experience.map(({ organization, logo }) => (
+        <li>
+          <img src={`/images/references/${logo}`} alt={organization} loading="lazy" decoding="async" />
+        </li>
       ))}
-    </div>
+    </ul>
   </section>
 
   <section class="shell section approach">

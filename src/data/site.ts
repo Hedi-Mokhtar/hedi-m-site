@@ -38,26 +38,13 @@ export const softwareServices = [
 ];
 
 export const experience = [
-  {
-    organization: 'SNCF Connect & Tech',
-    role: 'Ingénieur logiciel freelance',
-    description: 'Développement et maintenance d’applications, documentation et préparation de leur reprise par une autre équipe.',
-  },
-  {
-    organization: 'Decathlon France',
-    role: 'Développeur back-end',
-    description: 'Développement des services qui gèrent les achats et les retours, en magasin et en ligne.',
-  },
-  {
-    organization: 'Leroy Merlin',
-    role: 'Développeur full-stack',
-    description: 'Évolution d’une plateforme qui met en relation clients et artisans et facilite la facturation des prestations de pose.',
-  },
-  {
-    organization: 'Sopra Steria',
-    role: 'Développeur logiciel',
-    description: 'Refonte d’une messagerie et développement de services pour une application de prêt immobilier.',
-  },
+  { organization: 'SNCF Connect & Tech', logo: 'sncf-connect-tech.webp' },
+  { organization: 'Decathlon', logo: 'decathlon.webp' },
+  { organization: 'Leroy Merlin', logo: 'leroy-merlin.webp' },
+  { organization: 'Sopra Steria', logo: 'sopra-steria.webp' },
+  { organization: 'Société Générale (mission via Sopra Steria)', logo: 'societe-generale.svg' },
+  { organization: 'Sport Joie Lille', logo: 'sport-joie-lille.webp' },
+  { organization: 'My Digital School', logo: 'my-digital-school.svg' },
 ];
 
 export const approach = [
