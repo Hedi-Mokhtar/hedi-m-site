@@ -37,6 +37,16 @@ export const softwareServices = [
   },
 ];
 
+export const experience = [
+  { organization: 'SNCF Connect & Tech', logo: 'sncf-connect-tech.webp' },
+  { organization: 'Decathlon', logo: 'decathlon.webp' },
+  { organization: 'Leroy Merlin', logo: 'leroy-merlin.webp' },
+  { organization: 'Sopra Steria', logo: 'sopra-steria.webp' },
+  { organization: 'Société Générale (mission via Sopra Steria)', logo: 'societe-generale.svg' },
+  { organization: 'Sport Joie Lille', logo: 'sport-joie-lille.webp' },
+  { organization: 'My Digital School', logo: 'my-digital-school.svg' },
+];
+
 export const approach = [
   'Définir vos objectifs et examiner votre site si vous en avez déjà un.',
   'Valider les écrans et les contenus à reprendre.',
