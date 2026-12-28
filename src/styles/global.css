@@ -1,0 +1,138 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #24261f;
+  background: #f7f6f0;
+  --accent: #3a5230;
+  --line: #d7d9ca;
+  --muted: #505444;
+  scroll-behavior: smooth;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #986019; outline-offset: 5px; }
+img { display: block; max-width: 100%; height: auto; }
+p { line-height: 1.65; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, .project h3 { font-family: Georgia, serif; font-weight: 400; }
+
+.shell {
+  width: min(1120px, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.header, .footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem 2rem;
+  padding-block: 1.4rem;
+}
+
+.header { border-bottom: 1px solid var(--line); }
+.footer { border-top: 1px solid var(--line); }
+.brand { font-weight: 720; letter-spacing: -.025em; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .75rem 1.6rem; }
+nav a { font-size: .9rem; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+
+.skip {
+  position: absolute;
+  transform: translateY(-150%);
+  background: white;
+  padding: .6rem;
+}
+.skip:focus { transform: none; }
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+.hero-image {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: .6rem;
+}
+.eyebrow {
+  color: var(--accent);
+  font-size: .76rem;
+  font-weight: 720;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin-block: .85rem 1.4rem;
+  font-size: clamp(3rem, 9.5vw, 7rem);
+  line-height: .96;
+  letter-spacing: -.075em;
+}
+
+.hero h1 { font-size: clamp(2.8rem, 6vw, 5.2rem); }
+
+h1 em { color: var(--accent); font-weight: 400; }
+.intro { max-width: 36rem; font-size: clamp(1.05rem, 2.2vw, 1.35rem); color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.6rem; }
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  padding: .8rem 1.15rem;
+  border-radius: .35rem;
+  background: var(--accent);
+  color: white;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color .18s ease, transform .18s ease;
+}
+.button:hover { background: #293d22; transform: translateY(-2px); }
+.text-link { font-weight: 650; text-underline-offset: .3em; }
+
+.section { padding-block: clamp(2.5rem, 6vw, 4.5rem); scroll-margin-top: 1rem; }
+h2 { font-size: clamp(2.1rem, 5vw, 3.65rem); line-height: 1.02; letter-spacing: -.055em; }
+.projects, .services { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.project {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  background: #e7eadb;
+  border-radius: .6rem;
+  overflow: hidden;
+}
+.project-copy { display: grid; align-content: center; gap: 1rem; padding: clamp(1.3rem, 4vw, 3rem); }
+.project h3 { font-size: clamp(2rem, 4vw, 3.35rem); letter-spacing: -.05em; }
+.project img { width: 100%; height: 100%; min-height: 16rem; object-fit: cover; }
+.services { grid-template-columns: repeat(3, 1fr); }
+.services article { border-top: 1px solid var(--line); padding: 1.25rem 1rem 0 0; }
+.services h3 { font-size: 1.06rem; margin-bottom: .65rem; }
+.services p, .case-content p { color: var(--muted); }
+
+.approach { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; border-top: 1px solid var(--line); }
+.approach ol { margin: 0; padding-left: 1.4rem; }
+.approach li { padding: .65rem 0 .65rem .45rem; line-height: 1.45; }
+.contact { background: #e7eadb; border-radius: .6rem; padding: clamp(1.5rem, 6vw, 4rem); }
+.contact .eyebrow { margin: 0 0 .65rem; }
+.contact h2 + p { margin-block: 1rem 1.35rem; }
+.case { padding-block: 2rem 5rem; }
+.case header { margin-block: 2rem; }
+.case img { border-radius: .6rem; width: 100%; max-height: 36rem; object-fit: cover; }
+.case-content { display: grid; gap: 2.5rem; max-width: 44rem; margin-top: 3rem; }
+.case-content p { margin-top: .75rem; }
+.case-content .actions { margin-top: 0; }
+
+@media (max-width: 650px) {
+  .shell { width: calc(100% - 2rem); }
+  .header { align-items: flex-start; flex-direction: column; }
+  .hero, .project, .services, .approach { grid-template-columns: 1fr; }
+  .project img { height: auto; min-height: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  .button { transition: none; }
+  .button:hover { transform: none; }
+}
