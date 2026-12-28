@@ -16,7 +16,7 @@ Astro produit les pages publiques dans `dist/`. Les textes de l’offre se trouv
 Utiliser Node.js 26 et Python 3 pour reproduire les contrôles de la CI.
 
 1. Créer une branche et ouvrir une pull request vers `main`.
-2. Lancer `npm ci` puis `npm run check`. GitHub Actions relance ces commandes sur les pull requests et sur `main`. Le contrôle compile le site et vérifie les liens internes, les ancres et les ressources locales.
+2. Lancer `npm ci --ignore-scripts` puis `npm run check`. GitHub Actions relance ces commandes sur les pull requests et sur `main`. Le contrôle compile le site et vérifie les liens internes, les ancres et les ressources locales.
 3. Relire le rendu sur mobile et ordinateur, et vérifier les parcours modifiés sur l’aperçu Cloudflare Pages.
 4. Fusionner après validation. Cloudflare Pages déploie `main` vers [hedim.fr](https://hedim.fr/). Vérifier en production les pages touchées.
 
